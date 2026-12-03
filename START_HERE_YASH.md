@@ -6,6 +6,8 @@
 
 Lab access and onboarding are **done**. This tree is the working source of truth until it lands on GitHub.
 
+**Mentor review (2026-12-03):** read [`docs/MENTOR_REVIEW_2026-12-03.md`](docs/MENTOR_REVIEW_2026-12-03.md) before the next lab push. It covers what holds, what is already fixed, and what to do once dh5 is back.
+
 ---
 
 ## Drive to this picture
